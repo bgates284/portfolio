@@ -85,17 +85,17 @@
     @await RenderSectionAsync("Scripts", required: false)
 
     <script>
-        window.addEventListener('DOMContentLoaded', function () {
-            const selector = document.getElementById('stationSelector');
-            const audio = document.getElementById('audioPlayer');
-            const source = document.getElementById('audioSource');
+        // window.addEventListener('DOMContentLoaded', function () {
+        //     const selector = document.getElementById('stationSelector');
+        //     const audio = document.getElementById('audioPlayer');
+        //     const source = document.getElementById('audioSource');
 
-            selector.addEventListener('change', function () {
-                source.src = this.value;
-                audio.load();
-                //audio.play();
-            });
-        });
+        //     selector.addEventListener('change', function () {
+        //         source.src = this.value;
+        //         audio.load();
+        //         audio.play();
+        //     });
+        // });
     </script>
 </body>
 </html>
